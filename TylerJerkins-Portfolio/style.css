@@ -288,6 +288,86 @@
         margin-top: 0;
       }
 
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .project-card img {
+        display: block;
+        width: 100%;
+        aspect-ratio: .75;
+        object-fit: contain;
+        background: white;
+        border: 1px solid #ffffff33;
+        border-radius: 14px;
+      }
+
+      .project-card a:focus-visible {
+        outline: 2px solid var(--a);
+        outline-offset: 6px;
+      }
+
+      .project-card h3 {
+        margin-top: 16px;
+        font-size: clamp(18px, 2vw, 22px);
+      }
+
+      .project-card a:hover h3 {
+        color: var(--a);
+      }
+
+      .cipher-page h1 {
+        max-width: 800px;
+      }
+
+      .cipher-page > p {
+        max-width: 760px;
+      }
+
+      .cipher-form {
+        display: grid;
+        gap: 12px;
+        max-width: 760px;
+      }
+
+      .cipher-form label {
+        color: #f5f9ff;
+        font-weight: 600;
+      }
+
+      .cipher-form textarea,
+      .cipher-form input {
+        width: 100%;
+        border: 1px solid #405064;
+        border-radius: 8px;
+        padding: 14px;
+        background: #0b1625;
+        color: #f5f9ff;
+        font: inherit;
+      }
+
+      .cipher-form textarea {
+        resize: vertical;
+      }
+
+      .cipher-form textarea:focus,
+      .cipher-form input:focus {
+        outline: 2px solid var(--a);
+        outline-offset: 2px;
+      }
+
+      .cipher-form .btn {
+        justify-self: start;
+        font: inherit;
+        cursor: pointer;
+      }
+
+      .cipher-description {
+        margin-top: 28px;
+      }
+
       #contact .wrap {
         display: flex;
         align-items: center;
@@ -372,6 +452,10 @@
 
         .section {
           padding: 48px 0;
+        }
+
+        .project-grid {
+          grid-template-columns: 1fr;
         }
 
         .stats {
