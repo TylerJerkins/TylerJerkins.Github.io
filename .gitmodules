@@ -1,0 +1,3 @@
+[submodule "BasicPythonEncryption"]
+	path = TylerJerkins-Portfolio/Projects/BasicPythonEncryption
+	url = https://github.com/TylerJerkins/BasicPythonEncryption.git
