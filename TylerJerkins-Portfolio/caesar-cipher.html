@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Basic Caesar Cipher - Python | Tyler Jerkins</title>
+    <meta
+      name="description"
+      content="Try a basic Caesar cipher that shifts each character by a chosen integer."
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body id="top">
+    <header class="wrap">
+      <a class="brand" href="index.html" aria-label="Tyler Jerkins home">
+        <em>&lt;</em>TJ<em>/&gt;</em>
+      </a>
+      <nav>
+        <a href="index.html#projects">Projects</a>
+      </nav>
+      <a class="btn" href="index.html">Back to portfolio</a>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="wrap cipher-page">
+          <div class="label">Python project</div>
+          <h1>Basic Caesar Cipher<em>.</em></h1>
+          <p>
+            Enter a message and a cipher index to shift each character and see the result.
+          </p>
+
+          <form class="cipher-form">
+            <label for="plain-text">Text to encrypt</label>
+            <textarea id="plain-text" name="text" rows="4"></textarea>
+
+            <label for="cipher-index">Cipher index</label>
+            <input id="cipher-index" name="index" type="number" step="1" value="3" required>
+
+            <button class="btn main" type="submit">Encrypt text</button>
+
+            <label for="encrypted-text">Encrypted text</label>
+            <textarea id="encrypted-text" name="result" rows="4" readonly aria-live="polite"></textarea>
+          </form>
+
+          <p class="cipher-description">
+            The program reads your text and an integer cipher index. For each character, it adds the index to that character’s Unicode value and converts the result back to a character. A positive index shifts characters forward and a negative index shifts them backward. The shift applies to every character, including spaces and punctuation; it does not wrap letters at the end of the alphabet.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <span>© Tyler Jerkins</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <script src="caesar-cipher.js"></script>
+  </body>
+</html>
